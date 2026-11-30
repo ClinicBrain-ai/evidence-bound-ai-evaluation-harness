@@ -16,10 +16,12 @@ _TEMPLATES = (
     ("planned", rf"預計下次回診拍攝{_ZH_IMAGE}"),
     ("planned", rf"下回安排拍攝{_ZH_IMAGE}"),
     ("completed", rf"已拍攝{_ZH_IMAGE}"),
+    ("completed", rf"今日已完成{_ZH_IMAGE}拍攝"),
     ("not_done", rf"尚未拍攝{_ZH_IMAGE}"),
     ("unknown", rf"{_TOOTH} *根尖片完成與否未記載"),
     ("planned", rf"{_EN_IMAGE} was planned for the next visit"),
     ("completed", rf"{_EN_IMAGE} was taken"),
+    ("completed", rf"the periapical image of tooth {_TOOTH} was acquired today"),
     ("not_done", rf"{_EN_IMAGE} was not taken"),
     ("unknown", rf"completion of the periapical radiograph for tooth {_TOOTH} was not documented"),
 )

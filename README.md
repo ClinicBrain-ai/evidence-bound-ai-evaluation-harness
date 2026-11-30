@@ -59,7 +59,7 @@ cannot prove that an event was already complete as documented at V1. The caller 
 these IDs and the citations. Multiple cited notes must agree on visit, tooth and status.
 Uncited notes are outside the check, even when their wording would support the claim.
 
-[Beyond the nine templates · 中英文改寫挑戰](benchmarks/imaging_wording/README.md) measures false passes, extra reviews and parsed coverage on separately labeled examples.
+[Beyond the original nine templates · 中英文改寫挑戰](benchmarks/imaging_wording/README.md) measures false passes, extra reviews and parsed coverage on separately labeled examples.
 
 ### Run the contrast set
 
@@ -77,7 +77,7 @@ The ID-only rule is a comparison baseline. The original `validate` command check
 This is a deterministic, local check for a closed set of English and Traditional Chinese
 sentences about permanent-tooth periapical imaging. It compares four documentation
 states: `planned`, `completed`, `not_done`, and `unknown`. The [recognizer](evidence_bound_ai_evaluation_harness/event_text.py)
-lists all nine sentence templates. Unrecognized wording routes to human review. A match
+lists the supported sentence templates. Unrecognized wording routes to human review. A match
 applies only to the cited event, visit and status. These fixture results do not estimate
 performance on free-text clinical notes or establish that the event occurred.
 
