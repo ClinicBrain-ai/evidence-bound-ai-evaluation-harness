@@ -1,0 +1,10 @@
+{
+  "attached": "status_match",
+  "pending": "status_match",
+  "taken-only": "event_mismatch",
+  "filed-only": "event_mismatch",
+  "wrong-status": "status_mismatch",
+  "wrong-tooth": "event_mismatch",
+  "wrong-visit": "visit_mismatch",
+  "planned": "unrecognized_claim"
+}

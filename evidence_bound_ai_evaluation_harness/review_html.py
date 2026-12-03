@@ -6,11 +6,11 @@ from typing import Optional
 
 _REASONS = {
     "status_match": (
-        "所有引用來源都記載了相同的就診、牙位及拍攝狀態，與陳述一致。",
+        "所有引用來源都記載了相同的就診、牙位、事件及其狀態，與陳述一致。",
         "Every cited note agrees with the claim on the visit, tooth and imaging status.",
     ),
     "status_mismatch": (
-        "陳述與引用來源記載的拍攝狀態不同。",
+        "陳述與引用來源記載的事件狀態不同。",
         "The claim gives a different imaging status from the cited notes.",
     ),
     "no_citation": (
@@ -22,11 +22,11 @@ _REASONS = {
         "At least one cited source ID is missing from the packet.",
     ),
     "unrecognized_claim": (
-        "核對工具無法從陳述的句型辨識牙位與拍攝狀態。",
+        "核對工具無法從陳述的句型辨識牙位、事件與狀態。",
         "The checker could not read the tooth and imaging status from the claim’s wording.",
     ),
     "unrecognized_source": (
-        "核對工具無法從至少一筆引用來源的句型辨識牙位與拍攝狀態。",
+        "核對工具無法從至少一筆引用來源的句型辨識牙位、事件與狀態。",
         "The checker could not read the tooth and imaging status from at least one cited note.",
     ),
     "visit_mismatch": (
@@ -34,18 +34,18 @@ _REASONS = {
         "At least one cited note belongs to a different visit from the claim.",
     ),
     "event_mismatch": (
-        "至少一筆引用來源所指的根尖片牙位與陳述不同。",
-        "At least one cited note describes a periapical image of a different tooth.",
+        "至少一筆引用來源所指的牙位或事件與陳述不同。",
+        "At least one cited note describes a different tooth or event.",
     ),
     "conflicting_sources": (
-        "引用來源對同次就診、同一牙位的拍攝狀態有不同記載。",
+        "引用來源對同次就診、同一牙位與事件的狀態有不同記載。",
         "The cited notes give different imaging statuses for the same tooth and visit.",
     ),
 }
 _STATES = {
-    "planned": ("計畫拍攝", "Planned"),
-    "completed": ("已拍攝", "Completed"),
-    "not_done": ("尚未拍攝", "Not taken"),
+    "planned": ("計畫執行", "Planned"),
+    "completed": ("已完成", "Completed"),
+    "not_done": ("尚未執行", "Not done"),
     "unknown": ("完成與否未記載", "Completion undocumented"),
 }
 _STATUSES = {
@@ -200,7 +200,7 @@ def render_review(result: dict) -> str:
 </head>
 <body><main>
   <header><h1>根尖片紀錄核對 <span lang="en">Imaging status review</span></h1>
-    <p>本報告以合成資料核對陳述與引用紀錄中的就診、牙位及拍攝狀態。<br>
+    <p>本報告以合成資料核對陳述與引用紀錄中的就診、牙位、事件及其狀態。<br>
     <span lang="en">This synthetic document comparison checks each claim against its cited notes for the visit, tooth and documented imaging status.</span></p>
   </header>
   <nav aria-label="按結果瀏覽 · Browse by outcome">{" ".join(links)}

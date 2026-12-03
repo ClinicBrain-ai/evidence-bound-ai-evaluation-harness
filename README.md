@@ -61,6 +61,8 @@ Uncited notes are outside the check, even when their wording would support the c
 
 [Beyond the original nine templates · 中英文改寫挑戰](benchmarks/imaging_wording/README.md) measures false passes, extra reviews and parsed coverage on separately labeled examples.
 
+[拍攝和附入病歷有什麼不同？ · Try the chart attachment case](benchmarks/chart_attachment/README.md) compares documentation of chart attachment with image acquisition for the same tooth.
+
 ### Run the contrast set
 
 ```bash

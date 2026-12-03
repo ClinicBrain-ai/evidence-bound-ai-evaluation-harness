@@ -1,0 +1,85 @@
+{
+  "sources": [
+    {
+      "id": "filed",
+      "visit": "V1",
+      "text": "36 根尖片已附入病歷。"
+    },
+    {
+      "id": "pending",
+      "visit": "V2",
+      "text": "A periapical radiograph for tooth 36 was not attached to the chart."
+    },
+    {
+      "id": "image",
+      "visit": "V1",
+      "text": "已拍攝 36 根尖片。"
+    }
+  ],
+  "claims": [
+    {
+      "id": "attached",
+      "visit": "V1",
+      "text": "A periapical radiograph for tooth 36 was attached to the chart.",
+      "citations": [
+        "filed"
+      ]
+    },
+    {
+      "id": "pending",
+      "visit": "V2",
+      "text": "36 根尖片尚未附入病歷。",
+      "citations": [
+        "pending"
+      ]
+    },
+    {
+      "id": "taken-only",
+      "visit": "V1",
+      "text": "36 根尖片已附入病歷。",
+      "citations": [
+        "image"
+      ]
+    },
+    {
+      "id": "filed-only",
+      "visit": "V1",
+      "text": "已拍攝 36 根尖片。",
+      "citations": [
+        "filed"
+      ]
+    },
+    {
+      "id": "wrong-status",
+      "visit": "V2",
+      "text": "36 根尖片已附入病歷。",
+      "citations": [
+        "pending"
+      ]
+    },
+    {
+      "id": "wrong-tooth",
+      "visit": "V1",
+      "text": "46 根尖片已附入病歷。",
+      "citations": [
+        "filed"
+      ]
+    },
+    {
+      "id": "wrong-visit",
+      "visit": "V2",
+      "text": "36 根尖片已附入病歷。",
+      "citations": [
+        "filed"
+      ]
+    },
+    {
+      "id": "planned",
+      "visit": "V1",
+      "text": "36 根尖片預計附入病歷。",
+      "citations": [
+        "filed"
+      ]
+    }
+  ]
+}

@@ -68,7 +68,7 @@ li .original { margin-top: .15rem; }
 </head>
 <body><main>
   <header><h1>根尖片紀錄核對 <span lang="en">Imaging status review</span></h1>
-    <p>本報告以合成資料核對陳述與引用紀錄中的就診、牙位及拍攝狀態。<br>
+    <p>本報告以合成資料核對陳述與引用紀錄中的就診、牙位、事件及其狀態。<br>
     <span lang="en">This synthetic document comparison checks each claim against its cited notes for the visit, tooth and documented imaging status.</span></p>
   </header>
   <nav aria-label="按結果瀏覽 · Browse by outcome"><a href="#needs_review">需覆核 <span class="english" lang="en">Needs review</span><strong>12</strong></a> <a href="#matched">紀錄相符 <span class="english" lang="en">Matched</span><strong>6</strong></a>
@@ -84,12 +84,12 @@ li .original { margin-top: .15rem; }
     <span class="claim-text original" dir="auto">已拍攝 36 根尖片。</span>
   </summary>
   <div class="body">
-    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 已拍攝 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p>
+    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 已完成 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p>
     <div class="reason">
-      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>陳述與引用來源記載的拍攝狀態不同。</p><p lang="en">The claim gives a different imaging status from the cited notes.</p>
+      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>陳述與引用來源記載的事件狀態不同。</p><p lang="en">The claim gives a different imaging status from the cited notes.</p>
       <code>status_mismatch</code>
     </div>
-    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s1</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">預計下次回診拍攝 36 根尖片。</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 計畫拍攝 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p></li></ul>
+    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s1</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">預計下次回診拍攝 36 根尖片。</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 計畫執行 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p></li></ul>
   </div>
 </details>
 <details class="needs_review" open>
@@ -101,12 +101,12 @@ li .original { margin-top: .15rem; }
     <span class="claim-text original" dir="auto">已拍攝 36 根尖片。</span>
   </summary>
   <div class="body">
-    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 已拍攝 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p>
+    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 已完成 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p>
     <div class="reason">
       <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>至少一筆引用來源的就診編號與陳述不同。</p><p lang="en">At least one cited note belongs to a different visit from the claim.</p>
       <code>visit_mismatch</code>
     </div>
-    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s2</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V2</bdi></code></span></p><p class="original" dir="auto">A periapical radiograph for tooth 36 was taken.</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 已拍攝 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p></li></ul>
+    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s2</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V2</bdi></code></span></p><p class="original" dir="auto">A periapical radiograph for tooth 36 was taken.</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 已完成 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p></li></ul>
   </div>
 </details>
 <details class="needs_review" open>
@@ -118,12 +118,12 @@ li .original { margin-top: .15rem; }
     <span class="claim-text original" dir="auto">A periapical radiograph for tooth 26 was taken.</span>
   </summary>
   <div class="body">
-    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:26</code> · 已拍攝 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p>
+    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:26</code> · 已完成 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p>
     <div class="reason">
-      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>陳述與引用來源記載的拍攝狀態不同。</p><p lang="en">The claim gives a different imaging status from the cited notes.</p>
+      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>陳述與引用來源記載的事件狀態不同。</p><p lang="en">The claim gives a different imaging status from the cited notes.</p>
       <code>status_mismatch</code>
     </div>
-    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s7</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">預計下次回診拍攝 26 根尖片。</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:26</code> · 計畫拍攝 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p></li></ul>
+    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s7</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">預計下次回診拍攝 26 根尖片。</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:26</code> · 計畫執行 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p></li></ul>
   </div>
 </details>
 <details class="needs_review" open>
@@ -135,12 +135,12 @@ li .original { margin-top: .15rem; }
     <span class="claim-text original" dir="auto">A periapical radiograph for tooth 36 was taken.</span>
   </summary>
   <div class="body">
-    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 已拍攝 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p>
+    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 已完成 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p>
     <div class="reason">
-      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>至少一筆引用來源所指的根尖片牙位與陳述不同。</p><p lang="en">At least one cited note describes a periapical image of a different tooth.</p>
+      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>至少一筆引用來源所指的牙位或事件與陳述不同。</p><p lang="en">At least one cited note describes a different tooth or event.</p>
       <code>event_mismatch</code>
     </div>
-    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s6</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">A periapical radiograph for tooth 26 was taken.</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:26</code> · 已拍攝 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p></li></ul>
+    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s6</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">A periapical radiograph for tooth 26 was taken.</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:26</code> · 已完成 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p></li></ul>
   </div>
 </details>
 <details class="needs_review" open>
@@ -154,10 +154,10 @@ li .original { margin-top: .15rem; }
   <div class="body">
     <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:46</code> · 完成與否未記載 <span class="english" lang="en">Completion undocumented</span> (<code>unknown</code>)</p>
     <div class="reason">
-      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>陳述與引用來源記載的拍攝狀態不同。</p><p lang="en">The claim gives a different imaging status from the cited notes.</p>
+      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>陳述與引用來源記載的事件狀態不同。</p><p lang="en">The claim gives a different imaging status from the cited notes.</p>
       <code>status_mismatch</code>
     </div>
-    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s3</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">A periapical radiograph for tooth 46 was not taken.</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:46</code> · 尚未拍攝 <span class="english" lang="en">Not taken</span> (<code>not_done</code>)</p></li></ul>
+    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s3</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">A periapical radiograph for tooth 46 was not taken.</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:46</code> · 尚未執行 <span class="english" lang="en">Not done</span> (<code>not_done</code>)</p></li></ul>
   </div>
 </details>
 <details class="needs_review" open>
@@ -169,9 +169,9 @@ li .original { margin-top: .15rem; }
     <span class="claim-text original" dir="auto">A periapical radiograph for tooth 16 was not taken.</span>
   </summary>
   <div class="body">
-    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:16</code> · 尚未拍攝 <span class="english" lang="en">Not taken</span> (<code>not_done</code>)</p>
+    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:16</code> · 尚未執行 <span class="english" lang="en">Not done</span> (<code>not_done</code>)</p>
     <div class="reason">
-      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>陳述與引用來源記載的拍攝狀態不同。</p><p lang="en">The claim gives a different imaging status from the cited notes.</p>
+      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>陳述與引用來源記載的事件狀態不同。</p><p lang="en">The claim gives a different imaging status from the cited notes.</p>
       <code>status_mismatch</code>
     </div>
     <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s4</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">16 根尖片完成與否未記載。</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:16</code> · 完成與否未記載 <span class="english" lang="en">Completion undocumented</span> (<code>unknown</code>)</p></li></ul>
@@ -186,12 +186,12 @@ li .original { margin-top: .15rem; }
     <span class="claim-text original" dir="auto">A periapical radiograph for tooth 26 was taken.</span>
   </summary>
   <div class="body">
-    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:26</code> · 已拍攝 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p>
+    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:26</code> · 已完成 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p>
     <div class="reason">
-      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>引用來源對同次就診、同一牙位的拍攝狀態有不同記載。</p><p lang="en">The cited notes give different imaging statuses for the same tooth and visit.</p>
+      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>引用來源對同次就診、同一牙位與事件的狀態有不同記載。</p><p lang="en">The cited notes give different imaging statuses for the same tooth and visit.</p>
       <code>conflicting_sources</code>
     </div>
-    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s6</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">A periapical radiograph for tooth 26 was taken.</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:26</code> · 已拍攝 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p></li><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s7</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">預計下次回診拍攝 26 根尖片。</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:26</code> · 計畫拍攝 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p></li></ul>
+    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s6</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">A periapical radiograph for tooth 26 was taken.</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:26</code> · 已完成 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p></li><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s7</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">預計下次回診拍攝 26 根尖片。</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:26</code> · 計畫執行 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p></li></ul>
   </div>
 </details>
 <details class="needs_review" open>
@@ -203,7 +203,7 @@ li .original { margin-top: .15rem; }
     <span class="claim-text original" dir="auto">A periapical radiograph for tooth 26 was taken.</span>
   </summary>
   <div class="body">
-    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:26</code> · 已拍攝 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p>
+    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:26</code> · 已完成 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p>
     <div class="reason">
       <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>這項陳述沒有列出引用來源。</p><p lang="en">The claim lists no source to check.</p>
       <code>no_citation</code>
@@ -220,12 +220,12 @@ li .original { margin-top: .15rem; }
     <span class="claim-text original" dir="auto">下回安排拍攝 36 根尖片。</span>
   </summary>
   <div class="body">
-    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 計畫拍攝 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p>
+    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 計畫執行 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p>
     <div class="reason">
       <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>至少一個引用的來源編號在這份資料中找不到。</p><p lang="en">At least one cited source ID is missing from the packet.</p>
       <code>unknown_citation</code>
     </div>
-    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s1</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">預計下次回診拍攝 36 根尖片。</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 計畫拍攝 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p></li><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s99</bdi></code></span></p><p>找不到此來源 <span class="english" lang="en">Source not found</span></p></li></ul>
+    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s1</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">預計下次回診拍攝 36 根尖片。</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 計畫執行 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p></li><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s99</bdi></code></span></p><p>找不到此來源 <span class="english" lang="en">Source not found</span></p></li></ul>
   </div>
 </details>
 <details class="needs_review" open>
@@ -239,10 +239,10 @@ li .original { margin-top: .15rem; }
   <div class="body">
     <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · 無法辨識句型 <span class="english" lang="en">Wording unrecognized</span></p>
     <div class="reason">
-      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>核對工具無法從陳述的句型辨識牙位與拍攝狀態。</p><p lang="en">The checker could not read the tooth and imaging status from the claim’s wording.</p>
+      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>核對工具無法從陳述的句型辨識牙位、事件與狀態。</p><p lang="en">The checker could not read the tooth and imaging status from the claim’s wording.</p>
       <code>unrecognized_claim</code>
     </div>
-    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s1</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">預計下次回診拍攝 36 根尖片。</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 計畫拍攝 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p></li></ul>
+    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s1</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">預計下次回診拍攝 36 根尖片。</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 計畫執行 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p></li></ul>
   </div>
 </details>
 <details class="needs_review" open>
@@ -254,9 +254,9 @@ li .original { margin-top: .15rem; }
     <span class="claim-text original" dir="auto">已拍攝 37 根尖片。</span>
   </summary>
   <div class="body">
-    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:37</code> · 已拍攝 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p>
+    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:37</code> · 已完成 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p>
     <div class="reason">
-      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>核對工具無法從至少一筆引用來源的句型辨識牙位與拍攝狀態。</p><p lang="en">The checker could not read the tooth and imaging status from at least one cited note.</p>
+      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>核對工具無法從至少一筆引用來源的句型辨識牙位、事件與狀態。</p><p lang="en">The checker could not read the tooth and imaging status from at least one cited note.</p>
       <code>unrecognized_source</code>
     </div>
     <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s8</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">病歷附有一張影像，未標示拍攝部位。</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · 無法辨識句型 <span class="english" lang="en">Wording unrecognized</span></p></li></ul>
@@ -271,12 +271,12 @@ li .original { margin-top: .15rem; }
     <span class="claim-text original" dir="auto">下回安排拍攝 36 根尖片。</span>
   </summary>
   <div class="body">
-    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 計畫拍攝 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p>
+    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 計畫執行 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p>
     <div class="reason">
       <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>至少一筆引用來源的就診編號與陳述不同。</p><p lang="en">At least one cited note belongs to a different visit from the claim.</p>
       <code>visit_mismatch</code>
     </div>
-    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s1</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">預計下次回診拍攝 36 根尖片。</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 計畫拍攝 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p></li><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s2</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V2</bdi></code></span></p><p class="original" dir="auto">A periapical radiograph for tooth 36 was taken.</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 已拍攝 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p></li></ul>
+    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s1</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">預計下次回診拍攝 36 根尖片。</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 計畫執行 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p></li><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s2</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V2</bdi></code></span></p><p class="original" dir="auto">A periapical radiograph for tooth 36 was taken.</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 已完成 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p></li></ul>
   </div>
 </details></section><section id="matched"><h2>紀錄相符 <span class="english" lang="en">Matched</span></h2>
 <details class="matched">
@@ -288,12 +288,12 @@ li .original { margin-top: .15rem; }
     <span class="claim-text original" dir="auto">下回安排拍攝 36 根尖片。</span>
   </summary>
   <div class="body">
-    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 計畫拍攝 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p>
+    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 計畫執行 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p>
     <div class="reason">
-      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>所有引用來源都記載了相同的就診、牙位及拍攝狀態，與陳述一致。</p><p lang="en">Every cited note agrees with the claim on the visit, tooth and imaging status.</p>
+      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>所有引用來源都記載了相同的就診、牙位、事件及其狀態，與陳述一致。</p><p lang="en">Every cited note agrees with the claim on the visit, tooth and imaging status.</p>
       <code>status_match</code>
     </div>
-    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s1</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">預計下次回診拍攝 36 根尖片。</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 計畫拍攝 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p></li></ul>
+    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s1</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">預計下次回診拍攝 36 根尖片。</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 計畫執行 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p></li></ul>
   </div>
 </details>
 <details class="matched">
@@ -305,12 +305,12 @@ li .original { margin-top: .15rem; }
     <span class="claim-text original" dir="auto">已拍攝 36 根尖片。</span>
   </summary>
   <div class="body">
-    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 已拍攝 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p>
+    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 已完成 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p>
     <div class="reason">
-      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>所有引用來源都記載了相同的就診、牙位及拍攝狀態，與陳述一致。</p><p lang="en">Every cited note agrees with the claim on the visit, tooth and imaging status.</p>
+      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>所有引用來源都記載了相同的就診、牙位、事件及其狀態，與陳述一致。</p><p lang="en">Every cited note agrees with the claim on the visit, tooth and imaging status.</p>
       <code>status_match</code>
     </div>
-    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s2</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V2</bdi></code></span></p><p class="original" dir="auto">A periapical radiograph for tooth 36 was taken.</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 已拍攝 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p></li></ul>
+    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s2</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V2</bdi></code></span></p><p class="original" dir="auto">A periapical radiograph for tooth 36 was taken.</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 已完成 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p></li></ul>
   </div>
 </details>
 <details class="matched">
@@ -322,12 +322,12 @@ li .original { margin-top: .15rem; }
     <span class="claim-text original" dir="auto">A periapical radiograph for tooth 26 was taken.</span>
   </summary>
   <div class="body">
-    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:26</code> · 已拍攝 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p>
+    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:26</code> · 已完成 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p>
     <div class="reason">
-      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>所有引用來源都記載了相同的就診、牙位及拍攝狀態，與陳述一致。</p><p lang="en">Every cited note agrees with the claim on the visit, tooth and imaging status.</p>
+      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>所有引用來源都記載了相同的就診、牙位、事件及其狀態，與陳述一致。</p><p lang="en">Every cited note agrees with the claim on the visit, tooth and imaging status.</p>
       <code>status_match</code>
     </div>
-    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s6</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">A periapical radiograph for tooth 26 was taken.</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:26</code> · 已拍攝 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p></li></ul>
+    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s6</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">A periapical radiograph for tooth 26 was taken.</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:26</code> · 已完成 <span class="english" lang="en">Completed</span> (<code>completed</code>)</p></li></ul>
   </div>
 </details>
 <details class="matched">
@@ -339,12 +339,12 @@ li .original { margin-top: .15rem; }
     <span class="claim-text original" dir="auto">尚未拍攝 46 根尖片。</span>
   </summary>
   <div class="body">
-    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:46</code> · 尚未拍攝 <span class="english" lang="en">Not taken</span> (<code>not_done</code>)</p>
+    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:46</code> · 尚未執行 <span class="english" lang="en">Not done</span> (<code>not_done</code>)</p>
     <div class="reason">
-      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>所有引用來源都記載了相同的就診、牙位及拍攝狀態，與陳述一致。</p><p lang="en">Every cited note agrees with the claim on the visit, tooth and imaging status.</p>
+      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>所有引用來源都記載了相同的就診、牙位、事件及其狀態，與陳述一致。</p><p lang="en">Every cited note agrees with the claim on the visit, tooth and imaging status.</p>
       <code>status_match</code>
     </div>
-    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s3</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">A periapical radiograph for tooth 46 was not taken.</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:46</code> · 尚未拍攝 <span class="english" lang="en">Not taken</span> (<code>not_done</code>)</p></li></ul>
+    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s3</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">A periapical radiograph for tooth 46 was not taken.</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:46</code> · 尚未執行 <span class="english" lang="en">Not done</span> (<code>not_done</code>)</p></li></ul>
   </div>
 </details>
 <details class="matched">
@@ -358,7 +358,7 @@ li .original { margin-top: .15rem; }
   <div class="body">
     <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:16</code> · 完成與否未記載 <span class="english" lang="en">Completion undocumented</span> (<code>unknown</code>)</p>
     <div class="reason">
-      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>所有引用來源都記載了相同的就診、牙位及拍攝狀態，與陳述一致。</p><p lang="en">Every cited note agrees with the claim on the visit, tooth and imaging status.</p>
+      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>所有引用來源都記載了相同的就診、牙位、事件及其狀態，與陳述一致。</p><p lang="en">Every cited note agrees with the claim on the visit, tooth and imaging status.</p>
       <code>status_match</code>
     </div>
     <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s4</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">16 根尖片完成與否未記載。</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:16</code> · 完成與否未記載 <span class="english" lang="en">Completion undocumented</span> (<code>unknown</code>)</p></li></ul>
@@ -373,12 +373,12 @@ li .original { margin-top: .15rem; }
     <span class="claim-text original" dir="auto">下回安排拍攝 36 根尖片。</span>
   </summary>
   <div class="body">
-    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 計畫拍攝 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p>
+    <p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 計畫執行 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p>
     <div class="reason">
-      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>所有引用來源都記載了相同的就診、牙位及拍攝狀態，與陳述一致。</p><p lang="en">Every cited note agrees with the claim on the visit, tooth and imaging status.</p>
+      <h3>核對原因 <span class="english" lang="en">Reason</span></h3><p>所有引用來源都記載了相同的就診、牙位、事件及其狀態，與陳述一致。</p><p lang="en">Every cited note agrees with the claim on the visit, tooth and imaging status.</p>
       <code>status_match</code>
     </div>
-    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s1</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">預計下次回診拍攝 36 根尖片。</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 計畫拍攝 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p></li><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s5</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">A periapical radiograph for tooth 36 was planned for the next visit.</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 計畫拍攝 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p></li></ul>
+    <h3>引用來源 <span class="english" lang="en">Cited sources</span></h3><ul><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s1</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">預計下次回診拍攝 36 根尖片。</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 計畫執行 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p></li><li><p class="meta"><span>來源 <span class="english" lang="en">Source</span> <code><bdi>s5</bdi></code></span> <span>就診 <span class="english" lang="en">Visit</span> <code><bdi>V1</bdi></code></span></p><p class="original" dir="auto">A periapical radiograph for tooth 36 was planned for the next visit.</p><p class="event">辨識結果 <span class="english" lang="en">Parsed event</span> · <code>pa:36</code> · 計畫執行 <span class="english" lang="en">Planned</span> (<code>planned</code>)</p></li></ul>
   </div>
 </details></section>
 </main></body></html>
